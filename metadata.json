@@ -1,0 +1,6 @@
+{
+  "name": "Funmiforever Travels and Wellness",
+  "description": "Personalized travel planning, Airbnb accommodation, concierge services, and wellness & social support. Explore, experience, and create memories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

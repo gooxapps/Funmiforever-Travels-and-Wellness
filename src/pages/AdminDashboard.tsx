@@ -144,9 +144,6 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({ setActiveTab }) 
             </div>
             <h2 className="text-2xl font-black text-[#082D69]">Admin Portal Login</h2>
             <p className="text-xs text-slate-500">Secure access for Funmiforever administrators</p>
-            <p className="text-[11px] bg-amber-50 text-amber-800 p-2 rounded-xl font-medium border border-amber-200">
-              Demo Credentials: <span className="font-bold">admin</span> / <span className="font-bold">funmiforever2026</span>
-            </p>
           </div>
 
           {loginError && (

@@ -37,6 +37,10 @@ function loadSeedData(): Database {
       phone: "+1 (587) 703-9189",
       whatsappNumber: "15877039189",
       calendlyUrl: "https://calendly.com/funmiforever2004/30min?back=1",
+      instagramUrl: "https://www.instagram.com/funmiforever?cnvx=MWhsaXNtMTIxYmY3ZQ%3D%3D&utm_source=qr",
+      youtubeUrl: "https://youtube.com/@funmiforever?si=IzfLvVm8FIYaRONW",
+      facebookUrl: "https://facebook.com",
+      linkedinUrl: "https://linkedin.com",
       heroTitle: "FUNMIFOREVER",
       heroSubtitle: "TRAVELS AND WELLNESS",
       heroDescription: "We customize travel bookings to suit your needs — with comfort, affordability and care."

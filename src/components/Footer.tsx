@@ -16,8 +16,8 @@ export const Footer: React.FC<FooterProps> = ({ settings, setActiveTab, openCons
     email: "info@funmiforevertravels.com",
     phone: "+1 (403) 555-0199",
     facebookUrl: "https://facebook.com",
-    instagramUrl: "https://instagram.com",
-    youtubeUrl: "https://youtube.com",
+    instagramUrl: "https://www.instagram.com/funmiforever?cnvx=MWhsaXNtMTIxYmY3ZQ%3D%3D&utm_source=qr",
+    youtubeUrl: "https://youtube.com/@funmiforever?si=IzfLvVm8FIYaRONW",
     linkedinUrl: "https://linkedin.com",
   };
 

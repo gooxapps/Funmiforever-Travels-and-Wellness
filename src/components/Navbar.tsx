@@ -23,8 +23,8 @@ export const Navbar: React.FC<NavbarProps> = ({
     location: "Calgary, Canada",
     email: "info@funmiforevertravels.com",
     facebookUrl: "https://facebook.com",
-    instagramUrl: "https://instagram.com",
-    youtubeUrl: "https://youtube.com",
+    instagramUrl: "https://www.instagram.com/funmiforever?cnvx=MWhsaXNtMTIxYmY3ZQ%3D%3D&utm_source=qr",
+    youtubeUrl: "https://youtube.com/@funmiforever?si=IzfLvVm8FIYaRONW",
     linkedinUrl: "https://linkedin.com",
   };
 

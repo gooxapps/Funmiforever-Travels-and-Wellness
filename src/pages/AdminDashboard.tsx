@@ -1404,6 +1404,68 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
                 </div>
               </div>
 
+              <div className="border-b border-slate-100 pb-4">
+                <h3 className="font-bold text-sm text-[#082D69] mb-4">Official Social Media Links</h3>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 mb-1">Instagram Profile URL</label>
+                    <input
+                      type="url"
+                      value={settings.instagramUrl || ''}
+                      onChange={(e) => {
+                        const updated = { ...settings, instagramUrl: e.target.value };
+                        setSettings(updated);
+                        onUpdateSettings?.(updated);
+                      }}
+                      placeholder="https://www.instagram.com/funmiforever..."
+                      className="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 mb-1">YouTube Channel URL</label>
+                    <input
+                      type="url"
+                      value={settings.youtubeUrl || ''}
+                      onChange={(e) => {
+                        const updated = { ...settings, youtubeUrl: e.target.value };
+                        setSettings(updated);
+                        onUpdateSettings?.(updated);
+                      }}
+                      placeholder="https://youtube.com/@funmiforever..."
+                      className="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 mb-1">Facebook Page URL</label>
+                    <input
+                      type="url"
+                      value={settings.facebookUrl || ''}
+                      onChange={(e) => {
+                        const updated = { ...settings, facebookUrl: e.target.value };
+                        setSettings(updated);
+                        onUpdateSettings?.(updated);
+                      }}
+                      placeholder="https://facebook.com/..."
+                      className="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200"
+                    />
+                  </div>
+                  <div>
+                    <label className="block text-xs font-bold text-slate-700 mb-1">LinkedIn Profile URL</label>
+                    <input
+                      type="url"
+                      value={settings.linkedinUrl || ''}
+                      onChange={(e) => {
+                        const updated = { ...settings, linkedinUrl: e.target.value };
+                        setSettings(updated);
+                        onUpdateSettings?.(updated);
+                      }}
+                      placeholder="https://linkedin.com/in/..."
+                      className="w-full text-xs px-3.5 py-2.5 rounded-xl border border-slate-200"
+                    />
+                  </div>
+                </div>
+              </div>
+
               <div className="pt-2">
                 <button
                   type="submit"

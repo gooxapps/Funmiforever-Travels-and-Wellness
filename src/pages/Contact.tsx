@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send, CheckCircle, Sparkles } from 'lucide-react';
+import { Mail, Phone, MapPin, Send, CheckCircle, Sparkles, Instagram, Youtube, Facebook, Linkedin } from 'lucide-react';
 import { Settings } from '../types';
 
 interface ContactProps {
@@ -10,7 +10,11 @@ export const Contact: React.FC<ContactProps> = ({ settings }) => {
   const currentSettings = settings || {
     location: "Calgary, Alberta, Canada",
     email: "info@funmiforevertravels.com",
-    phone: "+1 (403) 555-0199"
+    phone: "+1 (403) 555-0199",
+    facebookUrl: "https://facebook.com",
+    instagramUrl: "https://www.instagram.com/funmiforever?cnvx=MWhsaXNtMTIxYmY3ZQ%3D%3D&utm_source=qr",
+    youtubeUrl: "https://youtube.com/@funmiforever?si=IzfLvVm8FIYaRONW",
+    linkedinUrl: "https://linkedin.com",
   };
 
   const [fullName, setFullName] = useState('');
@@ -113,6 +117,30 @@ export const Contact: React.FC<ContactProps> = ({ settings }) => {
                 </div>
               </li>
             </ul>
+
+            <div className="pt-4 border-t border-white/10 space-y-3">
+              <p className="text-[10px] font-bold text-slate-300 uppercase tracking-wider">Follow Us Online</p>
+              <div className="flex items-center gap-3">
+                <a 
+                  href={currentSettings.instagramUrl} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  aria-label="Instagram"
+                  className="flex items-center gap-2 bg-gradient-to-r from-[#F58529] via-[#DD2A7B] to-[#8134AF] hover:opacity-90 text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shadow-md"
+                >
+                  <Instagram className="w-4 h-4" /> Instagram
+                </a>
+                <a 
+                  href={currentSettings.youtubeUrl} 
+                  target="_blank" 
+                  rel="noopener noreferrer" 
+                  aria-label="YouTube"
+                  className="flex items-center gap-2 bg-[#FF0000] hover:bg-[#cc0000] text-white text-xs font-bold px-3.5 py-2 rounded-xl transition shadow-md"
+                >
+                  <Youtube className="w-4 h-4" /> YouTube
+                </a>
+              </div>
+            </div>
           </div>
         </div>
 

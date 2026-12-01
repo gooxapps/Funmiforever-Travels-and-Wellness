@@ -76,7 +76,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           className="flex items-center gap-3 cursor-pointer group"
         >
           <img 
-            src="/public/assets/aistudio/image_c6052cda.png" 
+            src="/assets/aistudio/image_c6052cda.png" 
             alt="Funmiforever Logo" 
             className="w-14 h-14 object-contain rounded-full shadow-sm"
           />

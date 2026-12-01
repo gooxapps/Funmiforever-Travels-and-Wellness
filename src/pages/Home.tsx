@@ -154,7 +154,7 @@ export const Home: React.FC<HomeProps> = ({
               <div className="lg:col-span-6 relative flex justify-center items-center mt-4 lg:mt-0 select-none">
                 <div className="relative w-full max-w-2xl transform hover:scale-[1.01] transition duration-500">
                   <img 
-                    src="/public/assets/aistudio/hero_traveler_collage.png" 
+                    src="/assets/aistudio/hero_traveler_collage.png" 
                     alt="Funmiforever Adventure Collage with traveler, airliner, and destination polaroids" 
                     className="w-full h-auto object-contain filter drop-shadow-2xl"
                   />
@@ -210,7 +210,7 @@ export const Home: React.FC<HomeProps> = ({
                 <div className="relative w-full max-w-lg flex items-center justify-center">
                   <div className="w-80 sm:w-96 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white p-3">
                     <img 
-                      src="/public/assets/aistudio/image_c6052cda.png" 
+                      src="/assets/aistudio/image_c6052cda.png" 
                       alt="Funmiforever Official Poster" 
                       className="w-full h-auto object-contain rounded-2xl"
                     />
@@ -332,7 +332,7 @@ export const Home: React.FC<HomeProps> = ({
               <div className="lg:col-span-6 relative flex justify-center items-center mt-4 lg:mt-0 select-none">
                 <div className="relative w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-white p-4">
                   <img 
-                    src="/public/assets/aistudio/card_support_exact.png" 
+                    src="/assets/aistudio/card_support_exact.png" 
                     alt="Hands holding red heart" 
                     className="w-full h-64 object-contain rounded-2xl bg-gradient-to-t from-pink-50 to-white"
                   />
@@ -409,7 +409,7 @@ export const Home: React.FC<HomeProps> = ({
             {/* Inset Photo on Right: Exact Airliner & Lagoon Picture */}
             <div className="absolute top-4 right-4 w-32 sm:w-36 h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white z-0 group-hover:scale-105 transition duration-300">
               <img 
-                src="/public/assets/aistudio/card_travel_exact.png" 
+                src="/assets/aistudio/card_travel_exact.png" 
                 alt="Travel Services Plane" 
                 className="w-full h-full object-cover"
               />
@@ -442,7 +442,7 @@ export const Home: React.FC<HomeProps> = ({
             {/* Inset Photo on Right: Exact Calgary Bedroom Stay */}
             <div className="absolute top-4 right-4 w-32 sm:w-36 h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white z-0 group-hover:scale-105 transition duration-300">
               <img 
-                src="/public/assets/aistudio/card_airbnb_exact.png" 
+                src="/assets/aistudio/card_airbnb_exact.png" 
                 alt="Comfortable Calgary Bedroom Stay" 
                 className="w-full h-full object-cover"
               />
@@ -475,7 +475,7 @@ export const Home: React.FC<HomeProps> = ({
             {/* Inset Photo on Right: Exact Hands Holding Heart Picture */}
             <div className="absolute top-4 right-4 w-32 sm:w-36 h-28 sm:h-32 rounded-2xl overflow-hidden shadow-md border-2 border-white z-0 group-hover:scale-105 transition duration-300">
               <img 
-                src="/public/assets/aistudio/card_support_exact.png" 
+                src="/assets/aistudio/card_support_exact.png" 
                 alt="Hands holding red heart" 
                 className="w-full h-full object-contain bg-pink-50"
               />
@@ -622,7 +622,7 @@ export const Home: React.FC<HomeProps> = ({
           {/* Right: Exact "Travel More - Worry Less ♡" Graphic Badge Crop */}
           <div className="z-10 hidden xl:flex items-center">
             <img 
-              src="/public/assets/aistudio/bottom_travel_more_badge.png" 
+              src="/assets/aistudio/bottom_travel_more_badge.png" 
               alt="Travel More - Worry Less" 
               className="h-16 w-auto object-contain filter drop-shadow-md"
             />

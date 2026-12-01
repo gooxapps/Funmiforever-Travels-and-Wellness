@@ -346,7 +346,7 @@ export const AdminDashboard: React.FC<AdminDashboardProps> = ({
       <aside className="w-full lg:w-72 bg-[#082D69] text-white p-6 space-y-6 shrink-0 shadow-2xl">
         <div className="flex items-center justify-between border-b border-white/10 pb-4">
           <div className="flex items-center gap-3">
-            <img src="/public/assets/aistudio/image_c6052cda.png" alt="Logo" className="w-10 h-10 object-contain rounded-full bg-white p-0.5" />
+            <img src="/assets/aistudio/image_c6052cda.png" alt="Logo" className="w-10 h-10 object-contain rounded-full bg-white p-0.5" />
             <div>
               <h3 className="font-black text-sm tracking-tight">FUNMIFOREVER</h3>
               <p className="text-[9px] text-[#F7C52B] font-bold uppercase">Admin Master Dashboard</p>

@@ -28,7 +28,7 @@ export const Footer: React.FC<FooterProps> = ({ settings, setActiveTab, openCons
         <div className="space-y-4">
           <div className="flex items-center gap-3">
             <img 
-              src="/public/assets/aistudio/image_c6052cda.png" 
+              src="/assets/aistudio/image_c6052cda.png" 
               alt="Logo" 
               className="w-12 h-12 object-contain rounded-full bg-white p-1"
             />

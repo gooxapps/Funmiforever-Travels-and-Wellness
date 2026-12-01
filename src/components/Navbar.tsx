@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Phone, Mail, MapPin, Facebook, Instagram, Youtube, Linkedin, Menu, X, Calendar, Sparkles } from 'lucide-react';
+import { Mail, MapPin, Facebook, Instagram, Youtube, Linkedin, Menu, X, Calendar } from 'lucide-react';
 import { Settings } from '../types';
 
 interface NavbarProps {
@@ -15,7 +15,6 @@ export const Navbar: React.FC<NavbarProps> = ({
   activeTab,
   setActiveTab,
   openConsultation,
-  openEnquiryModal
 }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
@@ -30,34 +29,38 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className="sticky top-0 z-50 bg-white shadow-md">
-      {/* Slim Navy Top Info Bar matching reference */}
-      <div className="bg-[#082D69] text-white text-xs py-2 px-4">
+    <header className="sticky top-0 z-50 bg-white shadow-sm">
+      {/* 1. Slim Navy Top Info Bar (Exact match to reference image) */}
+      <div className="bg-[#082D69] text-white text-[11px] py-1.5 px-4 font-medium tracking-wide">
         <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-          <div className="flex items-center gap-6">
-            <span className="flex items-center gap-1.5 font-medium text-white">
-              ✈️ Explore • Experience • Create Memories
-            </span>
+          {/* Left item: airplane icon + tagline */}
+          <div className="flex items-center gap-2">
+            <span className="text-white text-xs">✈</span>
+            <span className="font-semibold text-slate-100">Explore • Experience • Create Memories</span>
           </div>
-          <div className="flex items-center gap-6">
-            <span className="flex items-center gap-1 text-slate-200">
-              📍 {currentSettings.location}
+
+          {/* Right items: location, email, social icons */}
+          <div className="flex items-center gap-4 text-slate-200">
+            <span className="flex items-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-[#19A9E8]" /> {currentSettings.location}
             </span>
             <span className="text-slate-400">|</span>
-            <a href={`mailto:${currentSettings.email}`} className="flex items-center gap-1 text-slate-200 hover:text-white transition">
-              ✉️ {currentSettings.email}
+            <a href={`mailto:${currentSettings.email}`} className="flex items-center gap-1.5 hover:text-white transition">
+              <Mail className="w-3.5 h-3.5 text-[#19A9E8]" /> {currentSettings.email}
             </a>
-            <div className="flex items-center gap-2.5 pl-4">
-              <a href={currentSettings.facebookUrl} target="_blank" rel="noopener noreferrer" className="w-6 h-6 rounded-full bg-[#19A9E8] flex items-center justify-center text-white hover:opacity-90 transition shadow">
+            
+            {/* 4 Blue circular social buttons */}
+            <div className="flex items-center gap-2 pl-2">
+              <a href={currentSettings.facebookUrl} target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="w-6 h-6 rounded-full bg-[#1877F2] flex items-center justify-center text-white hover:opacity-90 transition shadow-sm">
                 <Facebook className="w-3.5 h-3.5 fill-white" />
               </a>
-              <a href={currentSettings.instagramUrl} target="_blank" rel="noopener noreferrer" className="w-6 h-6 rounded-full bg-[#19A9E8] flex items-center justify-center text-white hover:opacity-90 transition shadow">
+              <a href={currentSettings.instagramUrl} target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="w-6 h-6 rounded-full bg-[#19A9E8] flex items-center justify-center text-white hover:opacity-90 transition shadow-sm">
                 <Instagram className="w-3.5 h-3.5" />
               </a>
-              <a href={currentSettings.youtubeUrl} target="_blank" rel="noopener noreferrer" className="w-6 h-6 rounded-full bg-[#19A9E8] flex items-center justify-center text-white hover:opacity-90 transition shadow">
+              <a href={currentSettings.youtubeUrl} target="_blank" rel="noopener noreferrer" aria-label="YouTube" className="w-6 h-6 rounded-full bg-[#FF0000] flex items-center justify-center text-white hover:opacity-90 transition shadow-sm">
                 <Youtube className="w-3.5 h-3.5 fill-white" />
               </a>
-              <a href={currentSettings.linkedinUrl} target="_blank" rel="noopener noreferrer" className="w-6 h-6 rounded-full bg-[#19A9E8] flex items-center justify-center text-white hover:opacity-90 transition shadow">
+              <a href={currentSettings.linkedinUrl} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" className="w-6 h-6 rounded-full bg-[#0A66C2] flex items-center justify-center text-white hover:opacity-90 transition shadow-sm">
                 <Linkedin className="w-3.5 h-3.5 fill-white" />
               </a>
             </div>
@@ -65,55 +68,73 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
       </div>
 
-      {/* Main White Header matching reference */}
-      <div className="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-        {/* Logo */}
+      {/* 2. Main White Navigation Header */}
+      <div className="max-w-7xl mx-auto px-4 py-2.5 flex items-center justify-between">
+        {/* Full Brand Logo Lockup */}
         <div 
           onClick={() => setActiveTab('home')} 
           className="flex items-center gap-3 cursor-pointer group"
         >
           <img 
             src="/public/assets/aistudio/image_c6052cda.png" 
-            alt="Funmiforever Travels and Wellness Logo" 
-            className="w-16 h-16 sm:w-20 sm:h-20 object-contain rounded-full shadow-sm"
+            alt="Funmiforever Logo" 
+            className="w-14 h-14 object-contain rounded-full shadow-sm"
           />
+          <div>
+            <h1 className="text-xl sm:text-2xl font-black text-[#082D69] tracking-tight leading-none">
+              FUNMIFOREVER
+            </h1>
+            <p className="text-xs sm:text-sm font-black text-[#EC087B] tracking-wider uppercase leading-tight mt-0.5">
+              TRAVELS AND WELLNESS
+            </p>
+            <p className="font-script text-xs sm:text-sm text-[#082D69] font-bold italic tracking-wide leading-none mt-0.5">
+              Explore • Experience • Create Memories
+            </p>
+          </div>
         </div>
 
-        {/* Desktop Navigation matching reference: Home button is pink pill */}
+        {/* Desktop Navigation Links */}
         <nav className="hidden lg:flex items-center gap-6 font-bold text-sm text-slate-800">
-          <button 
-            onClick={() => setActiveTab('home')}
-            className={`px-5 py-2 rounded-full transition shadow-sm ${activeTab === 'home' ? 'bg-[#EC087B] text-white' : 'hover:text-[#EC087B]'}`}
-          >
-            Home
-          </button>
+          {/* Home Active Pill Button with black underline indicator */}
+          <div className="relative flex flex-col items-center">
+            <button 
+              onClick={() => setActiveTab('home')}
+              className={`px-5 py-1.5 rounded-full text-xs font-extrabold transition shadow-sm ${activeTab === 'home' ? 'bg-[#EC087B] text-white' : 'hover:text-[#EC087B]'}`}
+            >
+              Home
+            </button>
+            {activeTab === 'home' && (
+              <div className="w-10 h-0.5 bg-slate-900 mt-1 rounded-full"></div>
+            )}
+          </div>
 
+          {/* Our Services Dropdown */}
           <div className="relative group" onMouseEnter={() => setServicesDropdownOpen(true)} onMouseLeave={() => setServicesDropdownOpen(false)}>
             <button 
               onClick={() => setActiveTab('travel-services')}
-              className="flex items-center gap-1 hover:text-[#EC087B] transition py-1.5"
+              className={`flex items-center gap-1 hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'travel-services' ? 'text-[#EC087B]' : 'text-slate-800'}`}
             >
               Our Services ▾
             </button>
             {servicesDropdownOpen && (
-              <div className="absolute top-full left-0 w-64 bg-white shadow-xl rounded-xl p-2 border border-slate-100 py-2 z-50">
+              <div className="absolute top-full left-0 w-64 bg-white shadow-2xl rounded-2xl p-2 border border-slate-100 py-2 z-50">
                 <button 
                   onClick={() => { setActiveTab('travel-services'); setServicesDropdownOpen(false); }}
-                  className="w-full text-left px-3 py-2 rounded-lg hover:bg-[#F5F9FF] text-slate-700 hover:text-[#082D69] text-xs font-semibold"
+                  className="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-[#F5F9FF] text-slate-800 hover:text-[#082D69] text-xs font-bold"
                 >
-                  Travel Services (Visa, Flights, Cruises)
+                  ✈ Travel Services (Visa, Flights, Cruises)
                 </button>
                 <button 
                   onClick={() => { setActiveTab('accommodation'); setServicesDropdownOpen(false); }}
-                  className="w-full text-left px-3 py-2 rounded-lg hover:bg-[#F5F9FF] text-slate-700 hover:text-[#082D69] text-xs font-semibold"
+                  className="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-[#F5F9FF] text-slate-800 hover:text-[#082D69] text-xs font-bold"
                 >
-                  Airbnb & Calgary Stays
+                  🏠 Airbnb & Calgary Stays
                 </button>
                 <button 
                   onClick={() => { setActiveTab('wellness-support'); setServicesDropdownOpen(false); }}
-                  className="w-full text-left px-3 py-2 rounded-lg hover:bg-[#F5F9FF] text-slate-700 hover:text-[#082D69] text-xs font-semibold"
+                  className="w-full text-left px-3.5 py-2.5 rounded-xl hover:bg-[#F5F9FF] text-slate-800 hover:text-[#082D69] text-xs font-bold"
                 >
-                  Wellness & Social Support
+                  👥 Social Support & Concierge
                 </button>
               </div>
             )}
@@ -121,48 +142,52 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <button 
             onClick={() => setActiveTab('about')}
-            className={`hover:text-[#EC087B] transition py-1.5 ${activeTab === 'about' ? 'text-[#EC087B]' : ''}`}
+            className={`hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'about' ? 'text-[#EC087B]' : 'text-slate-800'}`}
           >
             About Us
           </button>
+
           <button 
             onClick={() => setActiveTab('consultation')}
-            className={`hover:text-[#EC087B] transition py-1.5 ${activeTab === 'consultation' ? 'text-[#EC087B]' : ''}`}
+            className={`hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'consultation' ? 'text-[#EC087B]' : 'text-slate-800'}`}
           >
             Consultation
           </button>
+
           <button 
             onClick={() => setActiveTab('accommodation')}
-            className={`hover:text-[#EC087B] transition py-1.5 ${activeTab === 'accommodation' ? 'text-[#EC087B]' : ''}`}
+            className={`hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'accommodation' ? 'text-[#EC087B]' : 'text-slate-800'}`}
           >
             Bookings
           </button>
+
           <button 
             onClick={() => setActiveTab('wellness-support')}
-            className={`hover:text-[#EC087B] transition py-1.5 ${activeTab === 'wellness-support' ? 'text-[#EC087B]' : ''}`}
+            className={`hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'wellness-support' ? 'text-[#EC087B]' : 'text-slate-800'}`}
           >
             Wellness
           </button>
+
           <button 
             onClick={() => setActiveTab('contact')}
-            className={`hover:text-[#EC087B] transition py-1.5 ${activeTab === 'contact' ? 'text-[#EC087B]' : ''}`}
+            className={`hover:text-[#EC087B] transition text-xs font-extrabold ${activeTab === 'contact' ? 'text-[#EC087B]' : 'text-slate-800'}`}
           >
             Contact
           </button>
         </nav>
 
-        {/* Right CTA Button matching reference */}
+        {/* Right CTA Button (Exact match) */}
         <div className="flex items-center gap-3">
           <button
             onClick={openConsultation}
-            className="bg-[#EC087B] hover:bg-[#d0066c] text-white font-bold px-5 py-2.5 rounded-full shadow-lg transition flex items-center gap-2 text-xs sm:text-sm"
+            className="bg-[#EC087B] hover:bg-[#d0066c] text-white font-extrabold px-6 py-2.5 rounded-full shadow-md transition flex items-center gap-2 text-xs tracking-wide transform hover:scale-105"
           >
             <Calendar className="w-4 h-4" /> Book Consultation
           </button>
 
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="lg:hidden p-2 text-[#082D69] hover:bg-slate-100 rounded-lg transition"
+            className="lg:hidden p-2 text-[#082D69] hover:bg-slate-100 rounded-xl transition"
             aria-label="Toggle menu"
           >
             {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}

@@ -147,6 +147,10 @@ export default function App() {
         {activeTab === 'admin-login' && (
           <AdminDashboard
             setActiveTab={setActiveTab}
+            settings={settings}
+            onUpdateSettings={setSettings}
+            services={services}
+            onUpdateServices={setServices}
           />
         )}
       </main>

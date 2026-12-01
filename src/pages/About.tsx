@@ -13,6 +13,12 @@ export const About: React.FC<AboutProps> = ({ settings, openConsultation }) => {
     email: "info@funmiforevertravels.com"
   };
 
+  const aboutTitle = settings?.aboutTitle || "About Funmiforever Travels and Wellness";
+  const aboutSubtitle = settings?.aboutSubtitle || `Based in ${currentSettings.location}, we are dedicated to making travel comfortable, affordable, convenient, and truly memorable.`;
+  const aboutPromise = settings?.aboutPromise || "We put our customers' interests first. Meeting their needs in a special way. Comfort travels and affordability is key.";
+  const aboutMission = settings?.aboutMission || "Funmiforever Travels and Wellness was established with a clear mission: to remove the stress and complexity from travel planning, short-term accommodation hunting, and lifestyle transitions. Whether you are flying across the globe, booking a family vacation, settling into Calgary, or seeking meaningful social connections, we stand by your side.";
+  const aboutPillarsText = settings?.aboutPillarsText || "Designed to support every facet of your journey and lifestyle.";
+
   return (
     <div className="max-w-7xl mx-auto px-4 py-12 space-y-16">
       {/* Header */}
@@ -21,10 +27,10 @@ export const About: React.FC<AboutProps> = ({ settings, openConsultation }) => {
           Explore • Experience • Create Memories
         </span>
         <h1 className="text-3xl sm:text-5xl font-black text-[#082D69] tracking-tight">
-          About Funmiforever Travels and Wellness
+          {aboutTitle}
         </h1>
         <p className="text-sm sm:text-base text-slate-600 leading-relaxed">
-          Based in {currentSettings.location}, we are dedicated to making travel comfortable, affordable, convenient, and truly memorable.
+          {aboutSubtitle}
         </p>
       </div>
 
@@ -35,10 +41,10 @@ export const About: React.FC<AboutProps> = ({ settings, openConsultation }) => {
             Our Core Brand Promise
           </h2>
           <blockquote className="border-l-4 border-[#EC087B] pl-4 italic text-sm text-slate-700 font-medium">
-            "We put our customers' interests first. Meeting their needs in a special way. Comfort travels and affordability is key."
+            "{aboutPromise}"
           </blockquote>
-          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-            Funmiforever Travels and Wellness was established with a clear mission: to remove the stress and complexity from travel planning, short-term accommodation hunting, and lifestyle transitions. Whether you are flying across the globe, booking a family vacation, settling into Calgary, or seeking meaningful social connections, we stand by your side.
+          <p className="text-xs sm:text-sm text-slate-600 leading-relaxed whitespace-pre-line">
+            {aboutMission}
           </p>
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
             <div className="flex items-center gap-2.5 text-xs font-bold text-[#082D69]">
@@ -71,7 +77,7 @@ export const About: React.FC<AboutProps> = ({ settings, openConsultation }) => {
       <div className="space-y-8">
         <div className="text-center max-w-xl mx-auto space-y-2">
           <h3 className="text-2xl font-black text-[#082D69]">Our Three Connected Service Areas</h3>
-          <p className="text-xs text-slate-600">Designed to support every facet of your journey and lifestyle.</p>
+          <p className="text-xs text-slate-600">{aboutPillarsText}</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">

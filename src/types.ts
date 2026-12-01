@@ -71,4 +71,9 @@ export interface Settings {
   heroTitle: string;
   heroSubtitle: string;
   heroDescription: string;
+  aboutTitle?: string;
+  aboutSubtitle?: string;
+  aboutPromise?: string;
+  aboutMission?: string;
+  aboutPillarsText?: string;
 }

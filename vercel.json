@@ -1,13 +1,17 @@
 {
+  "$schema": "https://openapi.vercel.sh/vercel.json",
   "version": 2,
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/index.ts": { "runtime": "nodejs20.x", "maxDuration": 30 }
+    "api/index.ts": {
+      "maxDuration": 30,
+      "includeFiles": "data/**"
+    }
   },
   "rewrites": [
-    { "source": "/api/:path*", "destination": "/api/index.ts" },
+    { "source": "/api/:path*", "destination": "/api" },
     { "source": "/public/assets/:path*", "destination": "/assets/:path*" },
-    { "source": "/(.*)", "destination": "/index.html" }
+    { "source": "/((?!api(?:/|$)).*)", "destination": "/index.html" }
   ]
 }

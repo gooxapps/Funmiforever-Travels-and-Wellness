@@ -48,11 +48,11 @@ export const Consultation: React.FC<ConsultationProps> = ({ settings }) => {
         </div>
 
         <div className="pt-6 border-t border-slate-100 grid grid-cols-1 sm:grid-cols-2 gap-4 text-left">
-          <div className="bg-[#F5F9FF] p-4 rounded-2xl flex items-center gap-3">
+          <div className="bg-[#F5F9FF] p-4 rounded-2xl flex items-center gap-3 min-w-0">
             <Mail className="w-5 h-5 text-[#19A9E8] shrink-0" />
-            <div>
+            <div className="min-w-0">
               <p className="text-[10px] text-slate-500 font-bold uppercase">Email Enquiries</p>
-              <p className="text-xs font-bold text-[#082D69]">{settings?.email || "info@funmiforevertravels.com"}</p>
+              <p className="text-xs font-bold text-[#082D69] break-all">{settings?.email || "info@funmiforevertravels.com"}</p>
             </div>
           </div>
           <div className="bg-[#F5F9FF] p-4 rounded-2xl flex items-center gap-3">

@@ -121,15 +121,15 @@ export const Footer: React.FC<FooterProps> = ({ settings, setActiveTab, openCons
             Get in Touch
           </h4>
           <ul className="space-y-3 text-xs text-slate-300">
-            <li className="flex items-start gap-2.5">
+            <li className="flex items-start gap-2.5 min-w-0">
               <MapPin className="w-4 h-4 text-[#19A9E8] shrink-0 mt-0.5" />
-              <span>{currentSettings.location}</span>
+              <span className="break-words">{currentSettings.location}</span>
             </li>
-            <li className="flex items-center gap-2.5">
+            <li className="flex items-center gap-2.5 min-w-0">
               <Mail className="w-4 h-4 text-[#19A9E8] shrink-0" />
-              <a href={`mailto:${currentSettings.email}`} className="hover:underline">{currentSettings.email}</a>
+              <a href={`mailto:${currentSettings.email}`} className="hover:underline break-all">{currentSettings.email}</a>
             </li>
-            <li className="flex items-center gap-2.5">
+            <li className="flex items-center gap-2.5 min-w-0">
               <Phone className="w-4 h-4 text-[#19A9E8] shrink-0" />
               <a href={`tel:${currentSettings.phone}`} className="hover:underline">{currentSettings.phone}</a>
             </li>

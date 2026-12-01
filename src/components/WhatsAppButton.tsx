@@ -16,11 +16,11 @@ export const WhatsAppButton: React.FC<WhatsAppButtonProps> = ({ settings }) => {
   };
 
   return (
-    <div className="fixed bottom-20 right-4 sm:bottom-6 sm:right-6 z-50">
+    <div className="fixed bottom-16 right-3 lg:bottom-6 lg:right-6 z-40">
       <button
         onClick={handleWhatsAppClick}
         aria-label="Chat on WhatsApp"
-        className="bg-[#25D366] hover:bg-[#20ba5a] text-white p-3.5 sm:p-4 rounded-full shadow-2xl flex items-center justify-center transition transform hover:scale-110 animate-bounce group"
+        className="bg-[#25D366] hover:bg-[#20ba5a] text-white p-3 sm:p-4 rounded-full shadow-2xl flex items-center justify-center transition transform hover:scale-110 group"
       >
         <MessageCircle className="w-7 h-7 sm:w-8 sm:h-8 fill-white" />
         <span className="max-w-0 overflow-hidden whitespace-nowrap group-hover:max-w-xs transition-all duration-300 ease-in-out text-xs font-bold pl-0 group-hover:pl-2">

@@ -68,7 +68,7 @@ export default function App() {
   }, [activeTab]);
 
   return (
-    <div className="min-h-screen bg-[#F5F9FF] flex flex-col font-sans text-slate-800 selection:bg-[#EC087B] selection:text-white">
+    <div className="min-h-screen w-full overflow-x-clip bg-[#F5F9FF] flex flex-col font-sans text-slate-800 selection:bg-[#EC087B] selection:text-white">
       {/* Navbar (hidden in admin login / dashboard if desired, or kept) */}
       {activeTab !== 'admin-login' && (
         <Navbar
@@ -81,7 +81,7 @@ export default function App() {
       )}
 
       {/* Main Page Content */}
-      <main className="flex-1">
+      <main className="flex-1 w-full min-w-0">
         {activeTab === 'home' && (
           <Home
             settings={settings}
